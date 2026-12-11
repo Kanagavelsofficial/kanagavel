@@ -3,78 +3,126 @@
 
 <div align="center">
 
-# 👋 Hey, I'm Kanagavel S
-
-### MERN Stack Developer | Full-Stack Web Developer
-
-Building modern, responsive and scalable web applications.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:581C87,100:9333EA&height=220&section=header&text=KANAGAVEL%20S&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=MERN%20STACK%20DEVELOPER%20%7C%20FULL%20STACK%20ENGINEER&descSize=14&descAlignY=58&animation=fadeIn" width="100%" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0D0D10?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kanagavelsofficial)
+<a href="YOUR_PORTFOLIO_URL">
+<img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://github.com/Kanagavelsofficial">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=MERN+Stack+Developer;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Products;Always+Learning+%26+Building" />
 
 </div>
 
 ---
 
-## 🚀 About Me
+## ◈ ABOUT ME
 
-- 🎓 BCA Student & MERN Stack Developer.
-- 💻 Passionate about full-stack web development.
-- 🎨 Interested in UI/UX design and modern interfaces.
-- 🔭 Currently building **CloudCut** – a video review and collaboration SaaS.
-- 🌱 Learning backend architecture and production-level development.
-- 🤝 Open to collaborating on interesting web development projects.
+```javascript
+const kanagavel = {
+    role: "MERN Stack Developer",
+    education: "BCA Student",
+    location: "Tamil Nadu, India",
 
-## 💻 Tech Stack
+    languages: ["JavaScript", "HTML", "CSS"],
 
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+    frontend: ["React.js", "Bootstrap"],
+    backend: ["Node.js", "Express.js"],
+    database: ["MongoDB", "MySQL"],
 
-### Backend & Database
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+    currentlyBuilding: "CloudCut",
+    interests: ["Full Stack Development", "UI/UX Design"],
 
-### Tools & Design
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+    motto: "Build. Learn. Innovate."
+};
+```
+
+## ◈ TECH ARSENAL
+
+<div align="center">
+
+### FRONTEND
+<img src="https://skillicons.dev/icons?i=html,css,js,react,bootstrap&theme=dark" />
+
+### BACKEND & DATABASE
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+
+### TOOLS & DESIGN
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" />
+
+</div>
 
 ---
 
-## 🔥 Featured Project
+## ◈ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
 
 ### ☁️ CloudCut
-A video review and collaboration platform built for video editors, editing agencies and clients.
 
-- Project-based video management.
-- Private client review links.
-- Timestamp-based feedback.
-- Video version management.
-- Client approval workflow.
+A video review and collaboration SaaS platform for editors, agencies and clients.
 
-**Tech:** React · Node.js · Express · MongoDB
+**Features**
+- Private video review links
+- Timestamp feedback
+- Version management
+- Client approval workflow
+
+`React` `Node.js` `MongoDB`
+
+</td>
+<td width="50%">
+
+### 🎓 Academic Automation
+
+A dynamic form management and approval platform.
+
+**Features**
+- Dynamic admin form builder
+- Role-based approvals
+- Email notifications
+- Staff and HOD workflows
+
+`MERN` `MySQL`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## ◈ GITHUB ANALYTICS
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kanagavelsofficial&show_icons=true&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kanagavelsofficial&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=8B5CF6&text_color=FFFFFF" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kanagavelsofficial&layout=compact&theme=tokyonight&hide_border=true)
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kanagavelsofficial&layout=compact&theme=tokyonight&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=FFFFFF" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Kanagavelsofficial&theme=tokyonight&hide_border=true)
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=Kanagavelsofficial&theme=tokyonight&hide_border=true&background=09090B&ring=A78BFA&fire=9333EA&currStreakLabel=A78BFA" />
+
+</div>
+
+---
+
+## ◈ CONTRIBUTION GRAPH
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kanagavelsofficial&bg_color=09090B&color=A78BFA&line=8B5CF6&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -82,8 +130,9 @@ A video review and collaboration platform built for video editors, editing agenc
 
 <div align="center">
 
-### 💡 "Code. Create. Innovate. Repeat."
+### 「 CODE • CREATE • INNOVATE 」
 
-⭐ Thanks for visiting my profile!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:581C87,100:09090B&height=120&section=footer" width="100%" />
 
 </div>
+
